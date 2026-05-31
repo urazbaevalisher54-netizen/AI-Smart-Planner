@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planner</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="planner-container">
+
+<h1 class="planner-title">
+AI Smart Planner
+</h1>
+
+<div class="clock-card">
+
+<div id="clock">
+00:00:00
+</div>
+
+<div id="date">
+2026
+</div>
+
+</div>
+
+<div class="tip-card">
+
+<h3>🤖 AI Maslahat</h3>
+
+<p id="tipText">
+Bugungi eng muhim vazifadan boshlang.
+</p>
+
+</div>
+
+<div class="progress-card">
+
+<h3>Kunlik Progress</h3>
+
+<div class="progress">
+
+<div id="progressBar"></div>
+
+</div>
+
+</div>
+
+<div class="task-card">
+
+<input
+type="text"
+id="taskInput"
+placeholder="Vazifa yozing">
+
+<input
+type="time"
+id="taskTime">
+
+<button id="addBtn">
+Qo'shish
+</button>
+
+</div>
+
+<div class="list-card">
+
+<h3>Ishlanmagan topshiriqlar</h3>
+
+<ul id="pendingList"></ul>
+
+</div>
+
+<div class="list-card">
+
+<h3>Ishlangan topshiriqlar</h3>
+
+<ul id="completedList"></ul>
+
+</div>
+
+<div class="bottom-menu">
+
+<a href="planner.html">
+🏠 Kun
+</a>
+
+<a href="statistics.html">
+📊 Statistika
+</a>
+
+<a href="settings.html">
+⚙ Sozlamalar
+</a>
+
+</div>
+
+</div>
+
+<script src="planner.js"></script>
+
+</body>
+</html>
